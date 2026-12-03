@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_multiple_files = true;
+option java_package = "ru.campus.equipment.grpc";
+
+service EquipmentService {
+  rpc CheckAvailability (AvailabilityRequest) returns (AvailabilityResponse);
+}
+
+message AvailabilityRequest { string equipment_id = 1; }
+message AvailabilityResponse { bool available = 1; string status = 2; }
