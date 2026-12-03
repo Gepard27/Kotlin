@@ -1,0 +1,10 @@
+spring:
+  application.name: equipment-service
+  main.web-application-type: none
+  datasource:
+    url: ${DATABASE_URL:jdbc:postgresql://localhost:5432/campus_equipment}
+    username: ${DATABASE_USER:campus}
+    password: ${DATABASE_PASSWORD:campus}
+server.port: ${HTTP_PORT:8081}
+equipment.grpc.port: ${EQUIPMENT_GRPC_PORT:9090}
+

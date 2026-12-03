@@ -9,4 +9,9 @@ spring:
 server:
   port: ${HTTP_PORT:8080}
 logging.level.ru.campus.equipment: ${LOG_LEVEL:INFO}
+spring.kafka.bootstrap-servers: ${KAFKA_BOOTSTRAP_SERVERS:kafka:9092}
+spring.kafka.producer.properties:
+  delivery.timeout.ms: 5000
+  request.timeout.ms: 2000
+  retries: 2
 

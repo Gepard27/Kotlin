@@ -8,6 +8,5 @@ data class Equipment(
     val name: String,
     val category: String,
     val location: String,
-    val status: EquipmentStatus
+    val status: EquipmentStatus,
 )
-

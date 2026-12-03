@@ -11,6 +11,5 @@ data class Booking(
     val endsAt: Instant,
     val purpose: String,
     val status: BookingStatus,
-    val createdAt: Instant
+    val createdAt: Instant,
 )
-
