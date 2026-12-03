@@ -1,0 +1,9 @@
+.env
+.gradle/
+build/
+server/.gradle/
+server/build/
+gradle-temp/
+.tools/
+*.zip
+

@@ -1,0 +1,8 @@
+CREATE TABLE app_user (
+    id UUID PRIMARY KEY,
+    name VARCHAR(120) NOT NULL,
+    email VARCHAR(254) NOT NULL UNIQUE,
+    role VARCHAR(16) NOT NULL CHECK (role IN ('USER', 'STAFF', 'ADMIN')),
+    api_key VARCHAR(100) NOT NULL UNIQUE
+);
+
