@@ -1,0 +1,12 @@
+spring:
+  application.name: campus-equipment
+  datasource:
+    url: ${DATABASE_URL:jdbc:postgresql://localhost:5432/campus_equipment}
+    username: ${DATABASE_USER:campus}
+    password: ${DATABASE_PASSWORD:campus}
+  flyway:
+    enabled: true
+server:
+  port: ${HTTP_PORT:8080}
+logging.level.ru.campus.equipment: ${LOG_LEVEL:INFO}
+
